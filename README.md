@@ -33,9 +33,8 @@ The Excel model (`Manorama_Credit_Memo_Model Original.xlsx`) is organized into s
 ---
 
 ## 📸 Model & Chart Previews
-*(Add 2–3 screenshots of your workbook tabs or charts to an `images/` folder in this repository and link them here for quick visual review.)*
-* `![Debt vs EBITDA and CFO Trends](images/debt_ebitda_cfo.png)`
-* `![Internal Scorecard and Stress Summary](images/scorecard_stress.png)`
+*Debt to EBIDTA and CFO Bar and Inventory Days line <img width="875" height="255" alt="image" src="https://github.com/user-attachments/assets/a1858565-0ceb-4267-a92e-763072f74cd0" />
+
 
 ---
 
